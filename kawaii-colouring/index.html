@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src https://*.clarity.ms; img-src 'self' data: https://*.clarity.ms; font-src 'self'; style-src 'self'; script-src 'self' 'sha256-K8uljYERYGVd+5Mcg8jD0B9P7mEAw4cXPGsp0HkESxo=' https://*.clarity.ms; connect-src https://*.clarity.ms; form-action 'self'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src https://*.clarity.ms; img-src 'self' data: https://*.clarity.ms; font-src 'self'; style-src 'self'; script-src 'self' 'sha256-wpERLhgZAgJQUWPegLXHxot1MZw+0iz8tpRMR6PM+fc=' https://*.clarity.ms; connect-src https://*.clarity.ms; form-action 'self'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>Kawaii Colouring: Cute Animals &amp; Kawaii Foods</title>
 <meta name="description" content="A calm, offline Android colouring app with 144 cute animal and kawaii food pages. Colour with bucket or brush, choose crayons, metallics and rainbow paint, and save pictures on your device." />
@@ -37,6 +37,12 @@
       "description": "A calm, offline Android colouring app with 144 cute animal and kawaii food pages. Colour with bucket or brush, choose crayons, metallics and rainbow paint, and save pictures on your device.",
       "url": "https://ejaad.co.uk/kawaii-colouring/",
       "image": "https://ejaad.co.uk/kawaii-colouring/assets/img/og.png",
+      "screenshot": [
+        "https://ejaad.co.uk/kawaii-colouring/assets/img/screens/animals.jpg",
+        "https://ejaad.co.uk/kawaii-colouring/assets/img/screens/foods.jpg",
+        "https://ejaad.co.uk/kawaii-colouring/assets/img/screens/colouring.jpg",
+        "https://ejaad.co.uk/kawaii-colouring/assets/img/screens/saved.jpg"
+      ],
       "operatingSystem": "Android",
       "applicationCategory": "EducationalApplication",
       "inLanguage": "en-GB"
@@ -124,8 +130,10 @@
 
       <div class="hero-stage">
         <figure class="hero-visual">
-          <img class="app-icon" src="assets/img/icon.png" alt="Kawaii Colouring app icon: a cute pastel flower palette with a smiling face." width="512" height="512" />
-          <figcaption class="hero-note">App icon — not an in-app screenshot.</figcaption>
+          <div class="phone">
+            <img src="assets/img/screens/colouring.jpg" alt="The Red Panda colouring screen: a full-screen outlined drawing, Brush and Bucket tools, Undo and clear buttons, and a row of colour swatches." width="741" height="1568" />
+          </div>
+          <figcaption class="hero-note">The colouring screen, on Android.</figcaption>
         </figure>
       </div>
     </div>
@@ -178,7 +186,67 @@
     </div>
   </section>
 
-  <section class="section section-dark" id="palette">
+  <section class="section section-dark" id="screens">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><span class="sq"></span>Screens</p>
+        <h2>Cute animals, kawaii foods,<br />and your saved pictures.</h2>
+        <p class="section-sub">The library, the colouring screen and Saved Pictures, as they look on the phone.</p>
+      </div>
+
+      <div class="screens-grid">
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/animals.jpg" alt="Cute Animals: 81 pages, a search box, and artwork cards for Cat, Puppy, Shiba Inu and Corgi." width="768" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>Cute Animals</strong>
+            <span>81 adorable friends, with search.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/foods.jpg" alt="Kawaii Foods: 63 pages, a search box, and artwork cards for Cupcake, Doughnut, Ice Cream and Ice Cream Sundae." width="777" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>Kawaii Foods</strong>
+            <span>63 yummy treats to colour.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/colouring.jpg" alt="The Red Panda colouring screen: a full-screen outlined drawing, Brush and Bucket tools, Undo and clear buttons, and a row of colour swatches." width="741" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>Colouring</strong>
+            <span>Bucket fill or brush, under the outlines.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/saved.jpg" alt="Saved Pictures: one saved Ice Cream picture dated 29 November 2026, a search box, and a delete action." width="747" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>Saved Pictures</strong>
+            <span>Finished pictures, kept on your device.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-lilac" id="palette">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow"><span class="sq"></span>Colours &amp; tools</p>
@@ -225,7 +293,7 @@
     </div>
   </section>
 
-  <section class="section section-lilac" id="library">
+  <section class="section section-mint" id="library">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow"><span class="sq"></span>The library</p>

@@ -137,12 +137,19 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-size: 0.76rem; color: var(--muted); background: rgba(255,255,255,0.7);
 }
 .hero-stage { display: flex; align-items: center; justify-content: center; }
-.hero-visual { width: 100%; max-width: 460px; }
-.app-icon {
-  width: min(100%, 380px); aspect-ratio: 1; margin-inline: auto;
-  border-radius: 28%; box-shadow: 0 34px 60px -30px rgba(217, 79, 147, 0.35);
+.hero-visual { width: 100%; max-width: 360px; margin-inline: auto; }
+.phone {
+  width: 100%;
+  padding: 8px;
+  border-radius: 30px;
+  background: #2a1a2f;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 40px 70px -34px rgba(53, 35, 58, 0.55), 0 12px 24px -18px rgba(53, 35, 58, 0.4);
+  overflow: hidden;
 }
-.hero-note { margin: 0.8rem 0 0; font-size: 0.72rem; color: var(--faint); text-align: center; }
+.phone img { width: 100%; height: auto; border-radius: 23px; }
+.hero-visual .phone { max-width: 330px; margin-inline: auto; }
+.hero-note { margin: 0.9rem 0 0; font-size: 0.72rem; color: var(--faint); text-align: center; }
 
 /* Sections */
 .section { padding-block: clamp(3rem, 5vw, 4.5rem); }
@@ -180,16 +187,32 @@ ul { margin: 0; padding: 0; list-style: none; }
 .feature h3 { margin-bottom: 0.5rem; }
 .feature p { color: var(--muted); font-size: 0.93rem; line-height: 1.6; }
 
+/* Screens */
+.screens-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; }
+.screen { margin: 0; }
+.screen-stage {
+  display: flex; justify-content: center; padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 18px;
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+}
+.screen .phone { max-width: 210px; }
+.screen figcaption { padding: 0.8rem 0.2rem 0; }
+.screen figcaption strong {
+  display: block; margin-bottom: 0.18rem; color: #fff;
+  font-family: var(--font-display); font-size: 0.92rem; font-weight: 600; letter-spacing: -0.02em;
+}
+.screen figcaption span { font-size: 0.76rem; line-height: 1.45; color: rgba(255, 255, 255, 0.62); }
+
 /* Palette showcase */
 .palette-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin-top: 2.2rem; }
 .palette-card {
-  padding: 1.4rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 14px;
-  background: linear-gradient(160deg, rgba(255,255,255,0.08), rgba(255,255,255,0.03));
+  padding: 1.4rem; border: 1px solid var(--line); border-radius: 14px;
+  background: #fff; box-shadow: 0 20px 40px -36px rgba(53, 35, 58, 0.35);
 }
-.palette-card h3 { color: #fff; margin-bottom: 0.45rem; }
-.palette-card p { color: rgba(255,255,255,0.66); font-size: 0.9rem; line-height: 1.6; margin-bottom: 1rem; }
+.palette-card h3 { color: var(--ink); margin-bottom: 0.45rem; }
+.palette-card p { color: var(--muted); font-size: 0.9rem; line-height: 1.6; margin-bottom: 1rem; }
 .swatches { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.swatch { width: 28px; height: 28px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); }
+.swatch { width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--line); }
 .swatch.rainbow { width: 100%; height: 28px; border-radius: 8px; background: linear-gradient(90deg,#ff5a5a,#ff9f43,#ffd93d,#6bcb77,#4d96ff,#9b5de5,#ff7eb3); }
 .sw-pink { background:#ff8fab; }
 .sw-orange { background:#ffb347; }
@@ -270,6 +293,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .nav > a:not(.nav-cta) { display: none; }
   .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
   .hero-stage { width: 100%; max-width: 400px; margin-inline: auto; }
+  .screens-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .palette-grid { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .two-col { grid-template-columns: 1fr; gap: 1.4rem; }
@@ -283,7 +307,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   .features { grid-template-columns: 1fr; }
   .hero h1 { font-size: clamp(2.5rem, 11vw, 3.4rem); }
   .facts li { font-size: 0.72rem; }
+  .screens-grid { gap: 0.8rem; }
+  .screen-stage { padding: 0.7rem; border-radius: 14px; }
   .footer-inner { flex-direction: column; gap: 1.5rem; }
+}
+@media (max-width: 480px) {
+  .screens-grid { grid-template-columns: 1fr; }
+  .screen .phone { max-width: 240px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
