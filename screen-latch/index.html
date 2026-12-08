@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src https://*.clarity.ms; img-src 'self' data: https://*.clarity.ms; font-src 'self'; style-src 'self'; script-src 'self' 'sha256-YzN5H5lqImjbmEru9HXy0XmNfG/kL1QYUVIUrESR+bw=' https://*.clarity.ms; connect-src https://*.clarity.ms; form-action 'self'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src https://*.clarity.ms; img-src 'self' data: https://*.clarity.ms; font-src 'self'; style-src 'self'; script-src 'self' 'sha256-PB7Ga9GqlCW46qD6TyEKdRoaJw1YjjnoU51L/Vly3SA=' https://*.clarity.ms; connect-src https://*.clarity.ms; form-action 'self'" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>Screen Latch: Toddler Lock for Android</title>
 <meta name="description" content="A floating padlock that freezes every touch while a programme keeps playing. Hidden corner hold or volume chord, then a PIN. No account, no ads, no internet permission." />
@@ -24,9 +24,9 @@
 
 <link rel="icon" href="assets/img/icon.png" type="image/png" />
 <link rel="apple-touch-icon" href="assets/img/icon.png" />
-<link rel="stylesheet" href="/assets/css/fonts.css?v=20261208" />
-<link rel="stylesheet" href="assets/css/styles.css?v=20261208" />
-<link rel="stylesheet" href="/assets/css/consent.css?v=20261208" />
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261209" />
+<link rel="stylesheet" href="assets/css/styles.css?v=20261209" />
+<link rel="stylesheet" href="/assets/css/consent.css?v=20261209" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,15 +38,14 @@
       "url": "https://ejaad.co.uk/screen-latch/",
       "image": "https://ejaad.co.uk/screen-latch/assets/img/og.png",
       "screenshot": [
-        "https://ejaad.co.uk/screen-latch/assets/img/screens/ready.jpg",
         "https://ejaad.co.uk/screen-latch/assets/img/screens/locked.jpg",
         "https://ejaad.co.uk/screen-latch/assets/img/screens/pin.jpg",
-        "https://ejaad.co.uk/screen-latch/assets/img/screens/settings.jpg",
-        "https://ejaad.co.uk/screen-latch/assets/img/screens/off.jpg"
+        "https://ejaad.co.uk/screen-latch/assets/img/screens/settings-v14.jpg",
+        "https://ejaad.co.uk/screen-latch/assets/img/screens/off-v14.jpg"
       ],
       "operatingSystem": "Android 8.0+",
       "applicationCategory": "UtilitiesApplication",
-      "softwareVersion": "1.1",
+      "softwareVersion": "1.4",
       "inLanguage": "en-GB"
     },
     {
@@ -122,7 +121,7 @@
           "name": "Which Android versions does Screen Latch support?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Android 8.0 and later. Screen Latch 1.1 is built and tested against Android 17."
+            "text": "Android 8.0 and later. Screen Latch 1.4 is built and tested against Android 17."
           }
         },
         {
@@ -220,7 +219,8 @@
         <h2>Freeze the screen,<br />not the fun.</h2>
         <p class="section-sub">
           Screen Latch sits above whatever is playing and swallows every touch. The video keeps
-          going; the controls, adverts and home screen stay out of reach.
+          going; the controls, adverts and home screen stay out of reach. There is no app list to
+          configure — whatever is in front when you latch is the app that stays.
         </p>
       </div>
 
@@ -238,12 +238,12 @@
         <li class="feature">
           <span class="feature-num">03</span>
           <h3>Hidden unlock</h3>
-          <p>Hold a hidden corner for four seconds by default — or both volume keys — then enter your 4-digit PIN.</p>
+          <p>Hold a hidden corner for 2–8 seconds, set in the app — or both volume keys — then enter your 4-digit PIN.</p>
         </li>
         <li class="feature">
           <span class="feature-num">04</span>
-          <h3>Allow-list watchdog</h3>
-          <p>Only the apps you choose may be in front while locked. Anything else is returned within about 350 ms.</p>
+          <h3>Latch captures the app</h3>
+          <p>The app in front when you tap the latch is the only one allowed to stay. Anything else is returned within about 350 ms. Latching from the home screen is refused.</p>
         </li>
         <li class="feature">
           <span class="feature-num">05</span>
@@ -263,23 +263,11 @@
     <div class="container">
       <div class="section-head">
         <p class="eyebrow"><span class="sq"></span>Screens</p>
-        <h2>Ready, locked, and back again.</h2>
-        <p class="section-sub">The setup screen, the PIN pad, and the off switch, as they look on the phone.</p>
+        <h2>The PIN pad, settings,<br />and the off switch.</h2>
+        <p class="section-sub">As they look on the phone, in version 1.4.</p>
       </div>
 
       <div class="screens-grid">
-        <figure class="screen">
-          <div class="screen-stage">
-            <div class="phone">
-              <img src="assets/img/screens/ready.jpg" loading="lazy" decoding="async" alt="Screen Latch in Ready state: a message says tap the floating lock to freeze the screen, with Lock now, Turn off Screen Latch, and setup rows for the touch shield service, display over other apps and battery optimisation." width="792" height="1568" />
-            </div>
-          </div>
-          <figcaption>
-            <strong>Ready</strong>
-            <span>The floating lock is on screen while you choose the programme.</span>
-          </figcaption>
-        </figure>
-
         <figure class="screen">
           <div class="screen-stage">
             <div class="phone">
@@ -295,19 +283,19 @@
         <figure class="screen">
           <div class="screen-stage">
             <div class="phone">
-              <img src="assets/img/screens/settings.jpg" loading="lazy" decoding="async" alt="The lower half of Screen Latch settings: apps the child can use, PIN, hidden hold and corner, volume key chord, keep screen awake, and the how-to steps." width="785" height="1568" />
+              <img src="assets/img/screens/settings-v14.jpg" loading="lazy" decoding="async" alt="Screen Latch settings: setup status, PIN, hidden hold at 3 seconds, hidden corner, volume key chord, keep screen awake, and the how-to steps." width="786" height="1568" />
             </div>
           </div>
           <figcaption>
             <strong>Settings</strong>
-            <span>Choose apps, change the hold, and keep the screen awake.</span>
+            <span>Hidden hold, hidden corner, volume chord, and keep-screen-awake.</span>
           </figcaption>
         </figure>
 
         <figure class="screen">
           <div class="screen-stage">
             <div class="phone">
-              <img src="assets/img/screens/off.jpg" loading="lazy" decoding="async" alt="Screen Latch turned off: a Turn on Screen Latch button above the setup rows." width="783" height="1568" />
+              <img src="assets/img/screens/off-v14.jpg" loading="lazy" decoding="async" alt="Screen Latch turned off: Turn on Screen Latch, with setup rows and unlock settings below." width="792" height="1568" />
             </div>
           </div>
           <figcaption>
@@ -334,7 +322,7 @@
         <li class="loop-step">
           <span class="step-num">01</span>
           <h3>Set it up once</h3>
-          <p>Enable the touch-shield accessibility service, allow display over other apps, and exempt Screen Latch from battery optimisation. Choose the apps your child may use and set a PIN.</p>
+          <p>Enable the touch-shield accessibility service, allow display over other apps, and exempt Screen Latch from battery optimisation. Set a 4-digit PIN.</p>
         </li>
         <li class="loop-step">
           <span class="step-num">02</span>
@@ -344,12 +332,12 @@
         <li class="loop-step">
           <span class="step-num">03</span>
           <h3>Tap the latch</h3>
-          <p>The padlock disappears and the shield engages. The screen stops responding to touch; playback carries on.</p>
+          <p>The padlock disappears and the shield engages on the app in front. The screen stops responding to touch; playback carries on.</p>
         </li>
         <li class="loop-step">
           <span class="step-num">04</span>
           <h3>Unlock</h3>
-          <p>Hold the hidden corner for four seconds — or both volume keys for 2.5 seconds — then enter the PIN. The padlock returns.</p>
+          <p>Hold the hidden corner for 2–8 seconds, set in the app — or both volume keys for 2.5 seconds — then enter the PIN. The padlock returns.</p>
         </li>
       </ol>
 
@@ -398,7 +386,7 @@
         <ul class="security-list">
           <li>
             <h3>Hidden corner hold</h3>
-            <p>A 90 dp corner region, held for four seconds by default (3–12 seconds configurable). No visual feedback; a single haptic confirms the hold.</p>
+            <p>A 90 dp corner region, held for a configurable 2–8 seconds. No visual feedback; a single haptic confirms the hold.</p>
           </li>
           <li>
             <h3>Volume chord</h3>
@@ -497,7 +485,7 @@
         </details>
         <details>
           <summary>Which Android versions?</summary>
-          <p>Android 8.0 and later. Screen Latch 1.1 is built and tested against Android 17.</p>
+          <p>Android 8.0 and later. Screen Latch 1.4 is built and tested against Android 17.</p>
         </details>
         <details>
           <summary>Is my data collected?</summary>
@@ -513,8 +501,9 @@
         <p class="eyebrow"><span class="sq"></span>Availability</p>
         <h2>Sideload today.<br />Play listing planned.</h2>
         <p class="section-sub">
-          Screen Latch 1.1 is built and hardware-verified. It is currently distributed as a sideload
-          APK; Play internal testing is planned for version 1.2.
+          Screen Latch 1.4 is built and hardware-verified. It is currently distributed as a sideload
+          APK; Play internal testing is planned for version 1.5. Version 1.4 fixes landscape drag so
+          the padlock reaches the full width.
         </p>
         <p class="availability-note">
           There is no download link on this page yet. Ask ejaad for the current build.
@@ -532,10 +521,10 @@
       <div class="availability-panel">
         <dl>
           <div><dt>Platform</dt><dd>Android 8.0+ (API 26+)</dd></div>
-          <div><dt>Version</dt><dd>1.1</dd></div>
+          <div><dt>Version</dt><dd>1.4</dd></div>
           <div><dt>Package</dt><dd>uk.co.ejaad.screenlatch</dd></div>
           <div><dt>Distribution</dt><dd>Sideload APK</dd></div>
-          <div><dt>Play listing</dt><dd>Planned (1.2)</dd></div>
+          <div><dt>Play listing</dt><dd>Planned (1.5)</dd></div>
           <div><dt>Account</dt><dd>None</dd></div>
           <div><dt>Internet</dt><dd>Not requested</dd></div>
         </dl>
@@ -581,7 +570,7 @@
   </div>
   <div class="container footer-base">
     <p>© <span id="year">2026</span> ejaad. All rights reserved.</p>
-    <p>Screen Latch · v1.1</p>
+    <p>Screen Latch · v1.4</p>
   </div>
 </footer>
 
@@ -596,7 +585,7 @@
   </div>
 </div>
 
-<script src="/assets/js/consent.js?v=20261208" defer></script>
-<script src="/assets/js/year.js?v=20261208" defer></script>
+<script src="/assets/js/consent.js?v=20261209" defer></script>
+<script src="/assets/js/year.js?v=20261209" defer></script>
 </body>
 </html>
