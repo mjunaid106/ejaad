@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src https://*.clarity.ms; img-src 'self' data: https://*.clarity.ms; font-src 'self'; style-src 'self'; script-src 'self' 'sha256-YzN5H5lqImjbmEru9HXy0XmNfG/kL1QYUVIUrESR+bw=' https://*.clarity.ms; connect-src https://*.clarity.ms; form-action 'self'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>Screen Latch: Toddler Lock for Android</title>
+<meta name="description" content="A floating padlock that freezes every touch while a programme keeps playing. Hidden corner hold or volume chord, then a PIN. No account, no ads, no internet permission." />
+<meta name="theme-color" content="#ffffff" />
+<link rel="canonical" href="https://ejaad.co.uk/screen-latch/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:site_name" content="Screen Latch" />
+<meta property="og:title" content="Screen Latch: Toddler Lock for Android" />
+<meta property="og:description" content="Freeze the screen while your child watches. Hidden unlock, no buttons, no internet permission." />
+<meta property="og:url" content="https://ejaad.co.uk/screen-latch/" />
+<meta property="og:image" content="https://ejaad.co.uk/screen-latch/assets/img/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Screen Latch: Toddler Lock for Android" />
+<meta name="twitter:description" content="Freeze the screen while your child watches. Hidden unlock, no buttons, no internet permission." />
+<meta name="twitter:image" content="https://ejaad.co.uk/screen-latch/assets/img/og.png" />
+
+<link rel="icon" href="assets/img/icon.png" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/icon.png" />
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261208" />
+<link rel="stylesheet" href="assets/css/styles.css?v=20261208" />
+<link rel="stylesheet" href="/assets/css/consent.css?v=20261208" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Screen Latch: Toddler Lock",
+      "description": "A floating padlock that freezes every touch on an Android phone or tablet while a programme keeps playing. Hidden corner hold or volume chord, then a 4-digit PIN. No account, no ads, no internet permission.",
+      "url": "https://ejaad.co.uk/screen-latch/",
+      "image": "https://ejaad.co.uk/screen-latch/assets/img/og.png",
+      "screenshot": [
+        "https://ejaad.co.uk/screen-latch/assets/img/screens/ready.jpg",
+        "https://ejaad.co.uk/screen-latch/assets/img/screens/locked.jpg",
+        "https://ejaad.co.uk/screen-latch/assets/img/screens/pin.jpg",
+        "https://ejaad.co.uk/screen-latch/assets/img/screens/settings.jpg",
+        "https://ejaad.co.uk/screen-latch/assets/img/screens/off.jpg"
+      ],
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.1",
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ejaad",
+          "item": "https://ejaad.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Screen Latch",
+          "item": "https://ejaad.co.uk/screen-latch/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Screen Latch work with YouTube, BBC iPlayer, Netflix and Google Photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Screen Latch sits above whichever app is playing; it is not tied to any one service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my child turn Screen Latch off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They would need to know the hidden corner, the hold time and the PIN. There is no visible unlock button and no prompt. Repeated wrong PINs lock out for longer each time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the video keep playing while the screen is locked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Screen Latch swallows touches, not playback. The programme carries on while the screen ignores every tap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Screen Latch stop my child leaving the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Back and the volume keys are blocked. Home and recents cannot be blocked by a normal Android app, so the watchdog brings the programme back to the front within about 350 ms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Screen Latch need an internet connection or an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The app requests no internet permission at all, and there is no sign-in, account or identifier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about the notification shade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android does not let an app see or close the notification shade. A child can pull it down, but anything they tap there is returned to the programme by the watchdog."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Android versions does Screen Latch support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android 8.0 and later. Screen Latch 1.1 is built and tested against Android 17."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data collected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Nothing leaves the device. Screen Latch has no analytics, no telemetry and no network permission."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="https://ejaad.co.uk" aria-label="ejaad — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" focusable="false">
+          <defs>
+            <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#4f7dff" />
+              <stop offset="1" stop-color="#2ee6a8" />
+            </linearGradient>
+          </defs>
+          <rect width="40" height="40" rx="9" fill="#12151d" />
+          <rect x=".6" y=".6" width="38.8" height="38.8" rx="8.4" fill="none" stroke="#fff" stroke-opacity=".14" />
+          <path d="M20 14.3V26.8h4.5a4.5 4.5 0 0 1-9 0" fill="none" stroke="url(#bg1)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="20" cy="9.4" r="2.4" fill="url(#bg1)" />
+        </svg>
+      </span>
+      <span class="brand-text">ejaad</span>
+    </a>
+
+    <span class="product-label">Screen Latch</span>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#overview">Overview</a>
+      <a href="#screens">Screens</a>
+      <a href="#how">How it works</a>
+      <a href="#security">Security</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="#availability">Availability</a>
+      <a class="nav-cta" href="https://ejaad.co.uk">ejaad.co.uk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sq"></span>Android app · a product by ejaad</p>
+        <h1>Screen Latch:<br /><span class="accent">Toddler lock</span></h1>
+        <p class="tagline">Latch the screen. Get your evening back.</p>
+        <p class="lede">
+          A floating padlock that freezes every touch while a programme keeps playing. Set the video
+          up, tap the latch, and hand over the device — no buttons, prompts or timer for little hands
+          to find.
+        </p>
+        <ul class="facts">
+          <li>Android 8.0+</li>
+          <li>Sideload build</li>
+          <li>No internet permission</li>
+          <li>No account</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="mailto:hello@ejaad.co.uk?subject=Screen%20Latch">Ask about Screen Latch</a>
+          <a class="btn btn-quiet" href="#how">How it works</a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <figure class="hero-visual">
+          <div class="phone">
+            <img src="assets/img/screens/locked.jpg" alt="Screen Latch's floating padlock over a YouTube Kids video on Android." width="724" height="1568" />
+          </div>
+          <figcaption class="hero-note">Screenshot: the floating lock over a video in YouTube Kids.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><span class="sq"></span>Overview</p>
+        <h2>Freeze the screen,<br />not the fun.</h2>
+        <p class="section-sub">
+          Screen Latch sits above whatever is playing and swallows every touch. The video keeps
+          going; the controls, adverts and home screen stay out of reach.
+        </p>
+      </div>
+
+      <ul class="features">
+        <li class="feature">
+          <span class="feature-num">01</span>
+          <h3>Invisible touch shield</h3>
+          <p>Every touch is swallowed while the programme keeps playing. No dimming, no overlay colour, no controls.</p>
+        </li>
+        <li class="feature">
+          <span class="feature-num">02</span>
+          <h3>Ready, then locked</h3>
+          <p>Setting up and locking are separate. Choose the programme first, then tap the padlock to freeze the screen.</p>
+        </li>
+        <li class="feature">
+          <span class="feature-num">03</span>
+          <h3>Hidden unlock</h3>
+          <p>Hold a hidden corner for four seconds by default — or both volume keys — then enter your 4-digit PIN.</p>
+        </li>
+        <li class="feature">
+          <span class="feature-num">04</span>
+          <h3>Allow-list watchdog</h3>
+          <p>Only the apps you choose may be in front while locked. Anything else is returned within about 350 ms.</p>
+        </li>
+        <li class="feature">
+          <span class="feature-num">05</span>
+          <h3>Floating padlock and tile</h3>
+          <p>Drag the padlock anywhere; its position is remembered. A Quick Settings tile can arm or lock, but never unlock.</p>
+        </li>
+        <li class="feature">
+          <span class="feature-num">06</span>
+          <h3>Survives reboot</h3>
+          <p>Armed and locked states persist through process death and reboot, and the screen can stay awake for slideshows.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-night" id="screens">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><span class="sq"></span>Screens</p>
+        <h2>Ready, locked, and back again.</h2>
+        <p class="section-sub">The setup screen, the PIN pad, and the off switch, as they look on the phone.</p>
+      </div>
+
+      <div class="screens-grid">
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/ready.jpg" loading="lazy" decoding="async" alt="Screen Latch in Ready state: a message says tap the floating lock to freeze the screen, with Lock now, Turn off Screen Latch, and setup rows for the touch shield service, display over other apps and battery optimisation." width="792" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>Ready</strong>
+            <span>The floating lock is on screen while you choose the programme.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/pin.jpg" loading="lazy" decoding="async" alt="The Enter PIN pad over a dimmed video, with digits 0 to 9, backspace and Cancel." width="724" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>PIN</strong>
+            <span>Hidden hold, then the PIN pad. Wrong entries clear silently.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/settings.jpg" loading="lazy" decoding="async" alt="The lower half of Screen Latch settings: apps the child can use, PIN, hidden hold and corner, volume key chord, keep screen awake, and the how-to steps." width="785" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>Settings</strong>
+            <span>Choose apps, change the hold, and keep the screen awake.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="screen">
+          <div class="screen-stage">
+            <div class="phone">
+              <img src="assets/img/screens/off.jpg" loading="lazy" decoding="async" alt="Screen Latch turned off: a Turn on Screen Latch button above the setup rows." width="783" height="1568" />
+            </div>
+          </div>
+          <figcaption>
+            <strong>Off</strong>
+            <span>A normal device until you turn Screen Latch on.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="how">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><span class="sq"></span>How it works</p>
+        <h2>Set the programme.<br />Then latch it.</h2>
+        <p class="section-sub">
+          The parent is still in charge while the padlock is visible. The freeze begins only when the
+          padlock is tapped.
+        </p>
+      </div>
+
+      <ol class="loop">
+        <li class="loop-step">
+          <span class="step-num">01</span>
+          <h3>Set it up once</h3>
+          <p>Enable the touch-shield accessibility service, allow display over other apps, and exempt Screen Latch from battery optimisation. Choose the apps your child may use and set a PIN.</p>
+        </li>
+        <li class="loop-step">
+          <span class="step-num">02</span>
+          <h3>Start the programme</h3>
+          <p>Open YouTube, BBC iPlayer, Netflix or a photo slideshow and get it playing full screen.</p>
+        </li>
+        <li class="loop-step">
+          <span class="step-num">03</span>
+          <h3>Tap the latch</h3>
+          <p>The padlock disappears and the shield engages. The screen stops responding to touch; playback carries on.</p>
+        </li>
+        <li class="loop-step">
+          <span class="step-num">04</span>
+          <h3>Unlock</h3>
+          <p>Hold the hidden corner for four seconds — or both volume keys for 2.5 seconds — then enter the PIN. The padlock returns.</p>
+        </li>
+      </ol>
+
+      <div class="states" aria-label="The three states">
+        <div class="state">
+          <div class="state-head"><span class="state-dot dot-off" aria-hidden="true"></span><h3>Off</h3></div>
+          <p>Nothing visible. A normal device with no shield and no padlock.</p>
+        </div>
+        <div class="state">
+          <div class="state-head"><span class="state-dot dot-ready" aria-hidden="true"></span><h3>Ready</h3></div>
+          <p>A small draggable padlock. The device stays usable while the parent sets up the programme.</p>
+        </div>
+        <div class="state">
+          <div class="state-head"><span class="state-dot dot-locked" aria-hidden="true"></span><h3>Locked</h3></div>
+          <p>No visible controls. The screen looks normal and ignores every touch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-night" id="security">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><span class="sq"></span>Security</p>
+        <h2>Nothing for little hands to find.</h2>
+        <p class="section-sub">
+          There is no unlock button, no prompt and no timer. The way back in is deliberately
+          unlabelled — and every shortcut can only make the device more locked.
+        </p>
+      </div>
+
+      <div class="security-grid">
+        <div class="security-intro">
+          <h2>Hidden by design.<br />Honest about limits.</h2>
+          <p>
+            Screen Latch is built to stop a curious child, not a determined attacker. It does not
+            pretend to be a kiosk, and it does not hide what Android will not allow.
+          </p>
+
+          <div class="scope">
+            <strong>Threat model</strong>
+            <p>A curious child aged roughly 2–7 with unlimited physical access and no tools. Not a teenager with a PC and <code>adb</code>.</p>
+          </div>
+        </div>
+
+        <ul class="security-list">
+          <li>
+            <h3>Hidden corner hold</h3>
+            <p>A 90 dp corner region, held for four seconds by default (3–12 seconds configurable). No visual feedback; a single haptic confirms the hold.</p>
+          </li>
+          <li>
+            <h3>Volume chord</h3>
+            <p>Both volume keys held for 2.5 seconds opens the PIN pad. If another accessibility service filters keys, the corner hold still works.</p>
+          </li>
+          <li>
+            <h3>Four-digit PIN</h3>
+            <p>Stored as a salted SHA-256 hash. A wrong entry clears silently, with no hint about how close it was.</p>
+          </li>
+          <li>
+            <h3>Escalating lockout</h3>
+            <p>Three wrong PINs: 15 seconds. Five: 60 seconds. Eight: five minutes. Twelve: 15 minutes. There are 10,000 possible PINs, so guessing is impractical.</p>
+          </li>
+          <li>
+            <h3>Fail-safe direction</h3>
+            <p>The Quick Settings tile, the padlock and even a reboot can only add a lock. Nothing in the app can remove the shield without the hidden hold or volume chord and the PIN.</p>
+          </li>
+          <li>
+            <h3>Recovery</h3>
+            <p>Safe mode disables third-party accessibility services, so Screen Latch can always be uninstalled if a PIN is forgotten.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="limits">
+        <div class="limit">
+          <h3>Home and recents can't be blocked</h3>
+          <p>No normal Android app can stop those keys. Screen Latch watches the foreground app and brings the programme straight back — within about 350 ms.</p>
+        </div>
+        <div class="limit">
+          <h3>The notification shade can't be closed</h3>
+          <p>Android does not let an app see or close the shade. A child can pull it down, but anything they tap there is returned to the programme.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="privacy">
+    <div class="container two-col">
+      <div>
+        <p class="eyebrow"><span class="sq"></span>Privacy</p>
+        <h2>No internet permission at all.</h2>
+      </div>
+      <div class="copy">
+        <p class="lead">No account. No ads. No tracking. Nothing leaves the device.</p>
+        <p>
+          Screen Latch requests no network access, collects nothing, and has no account, identifier
+          or telemetry. The armed and locked state and the PIN hash stay on the phone.
+        </p>
+        <ul class="perm-list">
+          <li><strong>Accessibility service</strong> — draws the shield and the padlock, tracks the foreground app, and filters Back and volume keys.</li>
+          <li><strong>Display over other apps</strong> — lets the watchdog bring the programme back to the front.</li>
+          <li><strong>Notifications</strong> — status messages only.</li>
+          <li><strong>Battery optimisation exemption</strong> — keeps the service alive when the device is idle.</li>
+          <li><strong>Vibrate</strong> — confirms a successful unlock.</li>
+        </ul>
+        <p class="privacy-note">
+          This marketing site uses consent-gated Microsoft Clarity to understand page usage. That is
+          website analytics only; the app has none. See the <a href="/privacy/">site privacy page</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-sand" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><span class="sq"></span>FAQ</p>
+        <h2>Questions parents ask.</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Does it work with YouTube, BBC iPlayer, Netflix and Google Photos?</summary>
+          <p>Yes. Screen Latch sits above whichever app is playing; it is not tied to any one service.</p>
+        </details>
+        <details>
+          <summary>Can my child turn it off?</summary>
+          <p>They would need to know the hidden corner, the hold time and the PIN. There is no visible button and no prompt. Repeated wrong PINs lock out for longer each time.</p>
+        </details>
+        <details>
+          <summary>Does the video keep playing?</summary>
+          <p>Yes. Touches are swallowed, not playback. The programme carries on while the screen ignores every tap.</p>
+        </details>
+        <details>
+          <summary>Will it stop my child leaving the app?</summary>
+          <p>Back and the volume keys are blocked. Home and recents cannot be blocked by any normal app, so Screen Latch immediately brings the programme back to the front.</p>
+        </details>
+        <details>
+          <summary>Does it need an internet connection or an account?</summary>
+          <p>No. The app has no internet permission and no sign-in.</p>
+        </details>
+        <details>
+          <summary>What about the notification shade?</summary>
+          <p>Android does not let an app see or close it. Your child can pull it down, but anything they tap there is returned immediately to the programme.</p>
+        </details>
+        <details>
+          <summary>Which Android versions?</summary>
+          <p>Android 8.0 and later. Screen Latch 1.1 is built and tested against Android 17.</p>
+        </details>
+        <details>
+          <summary>Is my data collected?</summary>
+          <p>No. Nothing leaves the device. There is no analytics, no telemetry and no network permission.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-mint" id="availability">
+    <div class="container availability-grid">
+      <div>
+        <p class="eyebrow"><span class="sq"></span>Availability</p>
+        <h2>Sideload today.<br />Play listing planned.</h2>
+        <p class="section-sub">
+          Screen Latch 1.1 is built and hardware-verified. It is currently distributed as a sideload
+          APK; Play internal testing is planned for version 1.2.
+        </p>
+        <p class="availability-note">
+          There is no download link on this page yet. Ask ejaad for the current build.
+        </p>
+        <p class="availability-note">
+          Android 13 and later needs “Allow restricted settings” for a sideloaded app before the
+          accessibility service can be enabled. The setup flow explains where to find it.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="mailto:hello@ejaad.co.uk?subject=Screen%20Latch%20build">hello@ejaad.co.uk</a>
+          <a class="btn btn-quiet" href="https://ejaad.co.uk">About ejaad</a>
+        </div>
+      </div>
+
+      <div class="availability-panel">
+        <dl>
+          <div><dt>Platform</dt><dd>Android 8.0+ (API 26+)</dd></div>
+          <div><dt>Version</dt><dd>1.1</dd></div>
+          <div><dt>Package</dt><dd>uk.co.ejaad.screenlatch</dd></div>
+          <div><dt>Distribution</dt><dd>Sideload APK</dd></div>
+          <div><dt>Play listing</dt><dd>Planned (1.2)</dd></div>
+          <div><dt>Account</dt><dd>None</dd></div>
+          <div><dt>Internet</dt><dd>Not requested</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="https://ejaad.co.uk" aria-label="ejaad — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <defs>
+              <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#4f7dff" />
+                <stop offset="1" stop-color="#2ee6a8" />
+              </linearGradient>
+            </defs>
+            <rect width="40" height="40" rx="9" fill="#0e1c22" />
+            <path d="M20 14.3V26.8h4.5a4.5 4.5 0 0 1-9 0" fill="none" stroke="url(#bg2)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="20" cy="9.4" r="2.4" fill="url(#bg2)" />
+          </svg>
+        </span>
+        <span class="brand-text">ejaad</span>
+      </a>
+      <p>Screen Latch is a product of ejaad. A floating padlock for the little hands that touch everything.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#overview">Overview</a>
+      <a href="#how">How it works</a>
+      <a href="#security">Security</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="#availability">Availability</a>
+      <a href="https://ejaad.co.uk">ejaad.co.uk ↗</a>
+      <a href="mailto:hello@ejaad.co.uk">hello@ejaad.co.uk</a>
+      <a href="/privacy/">Site privacy</a>
+      <a href="#" id="manageConsent">Manage analytics</a>
+    </nav>
+  </div>
+  <div class="container footer-base">
+    <p>© <span id="year">2026</span> ejaad. All rights reserved.</p>
+    <p>Screen Latch · v1.1</p>
+  </div>
+</footer>
+
+<div class="consent" id="consentBanner" role="region" aria-label="Analytics consent" hidden>
+  <p>
+    This site uses Microsoft Clarity to understand how pages are used. It loads only if you
+    accept. <a href="/privacy/">Privacy</a>.
+  </p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn-solid" id="consentAccept">Accept</button>
+    <button type="button" class="btn btn-quiet" id="consentDecline">Decline</button>
+  </div>
+</div>
+
+<script src="/assets/js/consent.js?v=20261208" defer></script>
+<script src="/assets/js/year.js?v=20261208" defer></script>
+</body>
+</html>

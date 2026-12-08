@@ -725,10 +725,11 @@ strong { font-weight: 600; }
 
 .app-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1rem;
 }
 .app-card {
+  grid-column: span 2;
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -743,6 +744,8 @@ strong { font-weight: 600; }
   border-color: var(--line-strong);
   box-shadow: 0 24px 45px -38px rgba(11, 11, 12, 0.5);
 }
+.app-card:nth-child(4),
+.app-card:nth-child(5) { grid-column: span 3; }
 .app-icon {
   width: 64px;
   height: 64px;
@@ -819,4 +822,7 @@ strong { font-weight: 600; }
 
 @media (max-width: 900px) {
   .app-grid { grid-template-columns: 1fr; }
+  .app-card,
+  .app-card:nth-child(4),
+  .app-card:nth-child(5) { grid-column: auto; }
 }
