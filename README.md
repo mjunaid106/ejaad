@@ -1,7 +1,7 @@
 # ejaad — website
 
-Marketing site for **ejaad**, a software consultancy building AI systems, mobile apps and
-games, websites, and corporate systems.
+Website for **ejaad** and its Android apps: Adhan, Cat Island, Treat Trail Learning, Kawaii
+Colouring, Screen Latch, and Availo.
 
 Live at **https://ejaad.co.uk/**
 
@@ -23,9 +23,9 @@ Plain, dependency-free static site — no build step, no framework, no `npm inst
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | The whole site (single page, anchored sections) |
+| `index.html` | Homepage and app index (anchored sections) |
 | `assets/css/styles.css` | Design tokens, layout, components, responsive rules |
-| `assets/js/main.js` | Mobile nav, scroll reveal, contact form `mailto:` handler |
+| `assets/js/main.js` | Mobile nav and scroll reveal |
 | `assets/img/` | Favicon (SVG), home-screen icon (PNG), Open Graph image (PNG) |
 | `404.html` | Custom not-found page |
 | `robots.txt`, `sitemap.xml` | Crawler hints |
@@ -48,11 +48,10 @@ Then open <http://localhost:8000>. Opening `index.html` directly also works.
 ## Editing
 
 **Contact email** — replace `hello@ejaad.co.uk` in `index.html` (search for it; it appears in the
-contact block, the 404 page, and the JSON-LD schema) and in `assets/js/main.js` (the `mailto:`
-target).
+contact block, the 404 page, and the JSON-LD schema) and in the product pages.
 
 **Copy** — every section is plain HTML in `index.html`, in this order:
-hero → services → approach → work → about → contact.
+hero → about → apps → contact.
 
 **Colours and type** — all tokens live at the top of `assets/css/styles.css` under `:root`
 (`--paper`, `--ink`, `--accent`, `--mint`, font stacks).
@@ -64,13 +63,13 @@ the same filename.
 
 GitHub Pages serves every file with `Cache-Control: max-age=600`, so browsers can keep old CSS
 and JS for up to ten minutes after a deploy. Stylesheet and script links therefore carry a
-version query (`?v=20261209`).
+version query (`?v=20261210`).
 
 After editing anything in `assets/css/`, `assets/js/`, or a product page's own `styles.css`, bump
 the token in every page so browsers fetch the new files immediately:
 
 ```powershell
-$old = '20261209'; $new = '20261216'
+$old = '20261210'; $new = '20261217'
 Get-ChildItem -Recurse -Filter *.html | ForEach-Object {
   (Get-Content $_.FullName -Raw).Replace("?v=$old", "?v=$new") |
     Set-Content $_.FullName -NoNewline -Encoding UTF8
@@ -113,18 +112,14 @@ Email stays on IONOS: the `MX`, SPF/DKIM/DMARC and autodiscover records must not
 HTTPS is issued and renewed by GitHub Pages. Keep **Enforce HTTPS** enabled in
 **Settings → Pages**.
 
-## Contact form
+## Contact
 
-The form has no backend: on submit, JavaScript validates the fields and opens the visitor's
-email client with a pre-filled message to `hello@ejaad.co.uk`. No data is stored.
-
-To collect submissions server-side instead, create a form endpoint (Formspree, Basin, Getform,
-Cloudflare Worker, etc.) and set the form's `action` and `method="post"`, then remove the
-`submit` handler from `assets/js/main.js`.
+The site has no enquiry form. Contact links open the visitor's mail app addressed to
+`hello@ejaad.co.uk`; nothing is submitted to this site.
 
 ## Accessibility & performance notes
 
-- Semantic landmarks, skip link, visible focus rings, labelled form inputs.
+- Semantic landmarks, skip link, visible focus rings, labelled links.
 - Respects `prefers-reduced-motion`.
 - Responsive from 320px up; mobile nav locks body scroll and closes on link click or `Esc`.
 - System-font fallbacks plus `font-display: swap`; no blocking scripts.

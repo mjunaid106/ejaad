@@ -8,18 +8,16 @@ machine-readable contact.
 
 ## What this site is
 
-A static marketing site hosted on **GitHub Pages**. There is no server-side code, no database, no
-login, no form endpoint and no cookies by default. The contact form composes a `mailto:` message in
-the visitor's mail client.
+A static site hosted on **GitHub Pages**. There is no server-side code, no database, no login, no
+form endpoint and no cookies by default. Contact links open a `mailto:` message in the visitor's
+mail client.
 
 ## Analytics and consent
 
 The site can load **Microsoft Clarity** to understand how the site is used. It is loaded only
 after the visitor chooses **Accept** in the consent banner; declining sets no Clarity script or
 cookie. The choice is stored in `localStorage` and can be reset with **Manage analytics** in the
-footer. The contact form is marked with `data-clarity-mask="true"`, so names, emails and
-messages are not captured in recordings. Clarity is used on the marketing pages, and only after
-consent.
+footer. Clarity is used on the site pages, and only after consent.
 
 ## Hardening in place
 
@@ -43,8 +41,8 @@ in front and add them there.
 
 ## Maintaining the CSP
 
-The homepage and the three product pages allow their JSON-LD blocks by hash. If a JSON-LD block
-changes, recompute the hash for that page and update its `script-src` value. For example:
+The homepage and each product page allow their JSON-LD blocks by hash. If a JSON-LD block changes,
+recompute the hash for that page and update its `script-src` value. For example:
 
 ```bash
 node -e "const c=require('crypto'),f=require('fs');const s=f.readFileSync('adhan/index.html','utf8');const m=s.match(/<script type=\"application\/ld\+json\">([\s\S]*?)<\/script>/);console.log('sha256-'+c.createHash('sha256').update(m[1]).digest('base64'))"
